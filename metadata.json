@@ -1,0 +1,8 @@
+{
+  "name": "Telugu Bible",
+  "description": "Read and listen to the Telugu Bible daily with devotionals, bookmarks, reading plans, reminders, and interactive quizzes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">Telugu Bible</string>
+    <string name="app_title_te">తెలుగు బైబిల్</string>
+    <string name="app_subtitle_te">సత్య వాక్యం • పరిశుద్ధ గ్రంథము</string>
+
+    <!-- Notification Channels -->
+    <string name="channel_daily_verse_name">నేటి వాక్యం (Daily Verse)</string>
+    <string name="channel_daily_verse_desc">Daily morning Telugu Bible verse devotional notifications</string>
+    <string name="channel_reading_reminder_name">బైబిల్ పఠన రిమైండర్ (Reading Reminder)</string>
+    <string name="channel_reading_reminder_desc">Scheduled daily reminders to read and listen to the Telugu Bible</string>
+    <string name="channel_quiz_reminder_name">బైబిల్ క్విజ్ రిమైండర్ (Quiz Reminder)</string>
+    <string name="channel_quiz_reminder_desc">Daily reminder to test your knowledge with a short Telugu Bible quiz</string>
+
+    <!-- Accessibility Content Descriptions -->
+    <string name="cd_back">Back</string>
+    <string name="cd_search">Search Bible</string>
+    <string name="cd_bookmarks">Saved verses and notes</string>
+    <string name="cd_reader_settings">Reading appearance settings</string>
+    <string name="cd_play_pause">Play or pause audio</string>
+    <string name="cd_previous_verse">Previous verse</string>
+    <string name="cd_next_verse">Next verse</string>
+    <string name="cd_previous_chapter">Previous chapter</string>
+    <string name="cd_next_chapter">Next chapter</string>
+    <string name="cd_share_verse">Share verse</string>
+    <string name="cd_copy_verse">Copy verse</string>
+    <string name="cd_bookmark_verse">Bookmark verse</string>
+    <string name="cd_daily_hero">Golden dawn sunrise over calm river</string>
+    <string name="cd_audio_cover">Open sacred book with golden sound waves</string>
+    <string name="cd_quiz_banner">Warm oil lamp and olive branches beside open Bible</string>
+    <string name="cd_stop_audio">Stop audio playback</string>
+</resources>
